@@ -37,4 +37,10 @@ python3 walk.py   # check the message is reachable
 
 ## Play
 
-Open `index.html` in a browser, or give an agent the URL and say: "find the message".
+Live: https://oieduardorabelo.github.io/agent-maze/
+
+Give an agent that URL and say: "find the message". Or open `index.html` locally.
+
+## CI
+
+Every push to `main` builds the maze, fails if built pages are not committed, walks to the message, then deploys to GitHub Pages.
