@@ -12,15 +12,16 @@ A plain HTML maze for AI agents. Like a D&D map, but every room is a web page.
 
 ## Files
 
-- `index.html` — the story and the door into the maze.
-- `maze.py` — the map (one ASCII drawing) and the room names. It checks the maze and builds the rooms.
-- `rooms/` — built pages. Do not edit by hand, run `python3 maze.py`.
+- `maze.py` — the map (one ASCII drawing), room names, story and message. It checks the maze is fair (every room reachable, one true path) and builds the pages.
+- `index.html`, `rooms/` — built pages. Do not edit by hand, run `python3 maze.py`.
+- `walk.py` — walks the built pages like an agent, following only links, and prints the shortest path. Spoiler.
 - `style.css` — one small style file.
 
 ## Build
 
 ```sh
-python3 maze.py
+python3 maze.py   # build
+python3 walk.py   # check the message is reachable
 ```
 
 ## Play
