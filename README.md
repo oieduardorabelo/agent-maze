@@ -2,6 +2,17 @@
 
 A plain HTML maze for AI agents. Like a D&D map, but every room is a web page.
 
+## Why
+
+To show the agent loop in a way you can watch. An agent can not see the whole map. It only sees one room at a time, so it must loop:
+
+1. **Observe** — read the room: what it sees and which exits are open.
+2. **Think** — pick an exit. Remember where it has been. Notice dead ends.
+3. **Act** — follow one link.
+4. **Repeat** — until it finds the message, then report it back.
+
+Every step is one page load, so the agent's path is easy to follow and easy to check: did it bring back the right words?
+
 ## Idea
 
 - The homepage tells a short story: at the end of the maze there is a message.
